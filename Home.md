@@ -1,1 +1,6 @@
-Welcome to the sonar-functional-test-harness wiki!
+Sonar Functional Test Harness
+===
+
+---
+
+This wiki covers usage examples of the library.
